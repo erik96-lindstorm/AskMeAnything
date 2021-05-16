@@ -3,11 +3,11 @@ import {TypeOrmModule} from "@nestjs/typeorm";
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { QuestionModule } from './question/question.module';
-import {Migration} from "typeorm";
+
 
 
 @Module({
-  imports: [QuestionModule, TypeOrmModule.forRoot(), Migration],
+  imports: [QuestionModule, TypeOrmModule.forRoot()],
   controllers: [AppController],
   providers: [AppService],
 })

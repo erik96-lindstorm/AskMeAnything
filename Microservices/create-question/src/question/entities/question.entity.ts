@@ -24,6 +24,6 @@ export class Question {
     @Column()
     Userid: number;
 
-    @ManyToMany(type => Keyword, keyword => keyword.keyword)
+    @ManyToMany(type => Keyword, keyword => keyword.questions)
     keywords: Keyword[];
 }
